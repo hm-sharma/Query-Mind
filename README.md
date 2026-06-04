@@ -214,4 +214,4 @@ NEXT_PUBLIC_API_URL=http://localhost:8000
 - `orders`: id, user_id, product_id, quantity, total_amount, created_at
 
 ## ⚠️ Note on Safety
-This is a **Playground App**. The validator is configured to allow all queries (including UPDATE/DELETE) to facilitate learning. In a production environment with real data, more restrictive rules should be applied.
+This is a **Playground App**. The validator is configured to allow all queries (including UPDATE/DELETE) to facilitate learning. 
